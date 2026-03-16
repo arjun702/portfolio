@@ -1,0 +1,21 @@
+{
+  "name": "arjun-cyberpunk-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cyberpunk-style single-page portfolio for Arjun Reddy (Data Scientist & ML Engineer).",
+  "scripts": {
+    "start": "npx serve .",
+    "lint": "echo \"No lint configured\""
+  },
+  "keywords": [
+    "portfolio",
+    "data-science",
+    "ml",
+    "cyberpunk"
+  ],
+  "author": "Arjun Reddy",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
+
